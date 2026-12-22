@@ -93,8 +93,8 @@ public class SetupActivity extends Activity implements View.OnClickListener {
     private static final int HTTP_PORT = 47615;
     private static final int DISCOVERY_PORT = 47616;
     private static final int REQUEST_FOLDER = 0x5055;
-    private static final int ACCENT = Color.rgb(241, 174, 54);
-    private static final int MUTED = Color.rgb(159, 178, 165);
+    private static final int ACCENT = Color.rgb(24, 169, 255);
+    private static final int MUTED = Color.rgb(160, 178, 202);
     // Game files being copied: the game does not start from a partial copy.
     private static final String INCOMPLETE = "game/.copy-incomplete";
     // Arguments the game activity adds at every start (1000 Club offline, the
@@ -248,15 +248,16 @@ public class SetupActivity extends Activity implements View.OnClickListener {
     }
 
     private void buildLayout() {
-        getWindow().setStatusBarColor(Color.rgb(15, 26, 20));
+        getWindow().setStatusBarColor(Color.BLACK);
         ScrollView scroll = new ScrollView(this);
-        scroll.setBackgroundColor(Color.rgb(15, 26, 20));
+        scroll.setBackgroundColor(Color.BLACK);
         LinearLayout column = new LinearLayout(this);
         column.setOrientation(LinearLayout.VERTICAL);
         column.setPadding(dp(28), dp(24), dp(28), dp(32));
         scroll.addView(column);
 
         text(column, "ORISAA HORIZON", 26, Color.WHITE, true);
+        text(column, "BETA v1", 12, Color.rgb(24, 169, 255), true);
         intro = text(column, "", 15, MUTED, false);
         // No Qualcomm kernel GPU driver: probably Mali (Tensor, Exynos, Dimensity), which
         // the game refuses at start unless the opt-in at the bottom is ticked.
