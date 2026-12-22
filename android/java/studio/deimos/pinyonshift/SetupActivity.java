@@ -258,6 +258,8 @@ public class SetupActivity extends Activity implements View.OnClickListener {
 
         text(column, "ORISAA HORIZON", 26, Color.WHITE, true);
         text(column, "BETA v1", 12, Color.rgb(24, 169, 255), true);
+        text(column, "OP GAMES", 15, Color.WHITE, true);
+        text(column, "Solo developer", 12, MUTED, false);
         intro = text(column, "", 15, MUTED, false);
         // No Qualcomm kernel GPU driver: probably Mali (Tensor, Exynos, Dimensity), which
         // the game refuses at start unless the opt-in at the bottom is ticked.
