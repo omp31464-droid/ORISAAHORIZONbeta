@@ -152,7 +152,17 @@ public class SetupActivity extends Activity implements View.OnClickListener {
         boolean asked = intent != null && (SETUP_ACTION.equals(intent.getAction())
                 || intent.getBooleanExtra("setup", false));
         if (gameReady() && !asked) {
-            startGame();
+            // Show the ORISAA HORIZON identity before handing off to the game.
+            getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
+                    WindowManager.LayoutParams.FLAG_FULLSCREEN);
+            final LogoSplashView splash = new LogoSplashView(this);
+            setContentView(splash);
+            splash.postDelayed(new Runnable() {
+                @Override
+                public void run() {
+                    if (!isFinishing()) startGame();
+                }
+            }, 2600);
             return;
         }
         buildLayout();
