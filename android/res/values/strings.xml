@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">ORISAA HORIZON</string>
+    <string name="app_version_label">Beta v1</string>
     <string name="shortcut_setup_short">Get files from PC</string>
     <string name="shortcut_setup_long">Get game files, DLC or a save from the PC</string>
 </resources>
